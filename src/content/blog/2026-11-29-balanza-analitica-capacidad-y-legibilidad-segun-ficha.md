@@ -1,7 +1,7 @@
 ---
-title: "Balanza analítica: capacidad y legibilidad según ficha"
+title: "Balanza de precisión: qué significa de verdad el 0,01 g"
 pubDate: 2026-11-29
-description: "Ninguna ficha declara exactitud ni repetibilidad; solo capacidad y legibilidad, que marcan qué puedes pesar y con qué resolución."
+description: "El 0,01 g del anuncio es el escalón de la pantalla, no la exactitud: ninguna de estas cinco fichas declara cuánto se equivoca la balanza."
 category: "mecánica"
 tags: ["comparativa", "ciencia", "hobbies"]
 type: "roundup"
@@ -19,14 +19,12 @@ specsThatMatter:
     why: "Es el hueco común a los cinco productos: ninguno especifica el error real frente al peso verdadero ni la variación entre pesadas repetidas. Sin ese dato, la legibilidad del display no garantiza que el número que ves sea fiable a esa escala."
   - spec: "Inclusión y método de calibración"
     why: "Determina si puedes verificar la balanza en casa: solo un modelo incluye pesa de calibración declarada, otro ofrece calibración externa con tecla CAL pero sin pesa incluida para su versión de mayor capacidad, y el resto no lo especifica."
-  - spec: "Alimentación"
-    why: "Pilas pequeñas (CR2032, AAA) priorizan portabilidad pero implican recambios más frecuentes a resoluciones finas; adaptador de CA favorece uso fijo en banco sin depender de batería."
 
 chooseBy:
   - scenario: "pesas muestras pequeñas de joyería, polvos o gemas por debajo de 50 g"
     priority: "legibilidad fina (0,001 g) y que incluya pesa de calibración, aunque la capacidad sea baja"
   - scenario: "necesitas pesar hasta varios kilos sin perder resolución fina"
-    priority: "balanza con mayor ratio capacidad/legibilidad, aunque no incluya pesa de calibración"
+    priority: "escalón de 0,01 g a varios kilos, sabiendo que es una promesa exigente: compra pesas de calibración y compruébala repitiendo pesadas"
   - scenario: "trabajas con cantidades grandes y no necesitas más allá de la décima de gramo"
     priority: "capacidad alta con legibilidad más basta y calibración de fábrica declarada"
   - scenario: "necesitas un certificado de exactitud trazable para control de calidad regulado"
@@ -34,7 +32,7 @@ chooseBy:
 
 comparison:
   columns: ["Capacidad máxima (g)", "Legibilidad (g)", "Alimentación", "Unidades de medida (cantidad)", "Peso del aparato (g)", "Divisiones (capacidad/legibilidad)"]
-  derivedNote: "Cálculo propio: capacidad máxima dividida entre legibilidad, que da el número de divisiones de escala. Un número mayor indica una resolución más fina en relación con el rango de peso, pero no implica exactitud real porque ninguna ficha declara ese dato."
+  derivedNote: "Cálculo propio: capacidad máxima dividida entre legibilidad, el número de escalones que la pantalla dice poder distinguir. No es una nota de calidad sino una medida de cuánto promete la ficha: cuanto más alto, más le exige al sensor, y sin un dato de repetibilidad no hay forma de saber si lo cumple. Como referencia, la norma OIML R76 limita las balanzas de clase II, las de laboratorio corriente, a 100.000 escalones de verificación."
 
 products:
   - name: "UNIWEIGH Balanza Digital Miligramo 0.001g/50g, Básculas de Precisión mg | Bascula para joyería,polvo,oro,gemas,balanza micro gramo con 6 unidades,tara,calibración, bascula de bolsillo con USB&batería"
@@ -46,7 +44,7 @@ products:
     rating: 4.4
     reviews: 693
     specs: ["50", "0,001", "2 pilas AAA o USB (no recargable)", "6", "100", "50.000"]
-    highlight: "Según su ficha, es la opción con mayor legibilidad (0,001 g) e incluye pesa de calibración de 50 g, pero su capacidad es la más baja del grupo. El fabricante aclara explícitamente que no incluye certificado de calibración, así que no hay dato de exactitud verificable."
+    highlight: "La legibilidad más fina de los cinco (0,001 g) y la única que trae pesa de calibración (50 g) y cubierta cortavientos, que a esa escala importa: una corriente de aire mueve el último dígito. Su capacidad es la más baja de los cinco, y el fabricante aclara que no incluye certificado de calibración."
   - name: "Bonvoisin Balanza Laboratorio Digital 600g/0,01g, Conteo y 6 Unidades | Balanza Analítica Precisión, Tara, Auto-Cero, Gran LCD, Plato Inox, Doble Alim., Ideal para Lab., Joyería, Farmacia"
     shortName: "Bonvoisin 500/600g 0,01g"
     tier: "capacidad media, dato contradictorio"
@@ -76,7 +74,7 @@ products:
     rating: 4.2
     reviews: 109
     specs: ["200", "0,01", "2 pilas CR2032", "no disponible", "147", "20.000"]
-    highlight: "Es la ficha más escueta del grupo: solo declara capacidad y el escalón que llama 'precisión', sin exactitud, repetibilidad, método de calibración ni número de unidades. Su formato de bolsillo (147 g, 7,5x16,7x1,6 cm) es su rasgo diferencial declarado, no sus datos metrológicos."
+    highlight: "Es la ficha más escueta de las cinco: solo declara capacidad y el escalón que llama 'precisión', sin exactitud, repetibilidad, método de calibración ni número de unidades. Su formato de bolsillo (147 g, 7,5x16,7x1,6 cm) es su rasgo diferencial declarado, no sus datos metrológicos."
   - name: "Bonvoisin Balanza de Laboratorio 5000g/0.01g, 13 Unidades, Tara, Conteo | Báscula Analítica de Alta Precisión, Plato Inox 16x18cm, Calibrada en Fábrica para Joyería, Laboratorio y Uso Científico"
     shortName: "Bonvoisin 5000g 0,01g"
     tier: "capacidad y resolución combinadas"
@@ -86,33 +84,35 @@ products:
     rating: 4.3
     reviews: 439
     specs: ["5000", "0,01", "Batería de 9V o cargador", "13", "2110", "500.000"]
-    highlight: "Combina la mayor capacidad del grupo con la legibilidad más fina en ese rango, lo que le da el ratio de divisiones más alto calculado aquí. El propio fabricante advierte que esta versión de 5000 g no incluye pesas de calibración, así que tendrás que conseguirlas aparte para verificarla."
+    highlight: "5000 g con escalón de 0,01 g: 500.000 escalones, cinco veces el límite de la clase II de la OIML, en una balanza de galga extensométrica. Su ficha no dice con qué repetibilidad, y el fabricante advierte que esta versión no incluye pesas de calibración: para verificarla necesitas comprarlas aparte."
 
 pitfalls:
   - claim: "«Balanza analítica» o «de precisión» en el título"
     reality: "El nombre comercial no garantiza exactitud de laboratorio: ninguna de estas cinco fichas declara exactitud, repetibilidad ni linealidad, que son los datos que realmente certifican precisión metrológica."
   - claim: "«Pre-Calibrada Lista Para Usar» / «Calibrada y probada antes del envío»"
-    reality: "Significa que el fabricante ajustó el cero antes de enviarla, pero la ficha no dice con qué pesa patrón, con qué trazabilidad ni si esa calibración resiste el transporte. No sustituye una calibración periódica con pesa certificada por el usuario."
+    reality: "Significa que el fabricante la ajustó con una pesa conocida antes de enviarla, pero la ficha no dice con cuál, con qué trazabilidad ni si ese ajuste sobrevive al transporte. Calibrar no es poner a cero (eso es la tara): es ajustar la pendiente, y por eso hace falta una pesa."
   - claim: "Capacidad anunciada en el título (ej. «600g»)"
     reality: "En uno de los productos el título y las viñetas/tabla no coinciden (600 g vs 500 g), así que el número del título no siempre refleja el dato real de la ficha técnica."
   - claim: "Legibilidad de 0,001 g en balanzas de bolsillo económicas"
     reality: "La legibilidad es solo el paso mínimo que muestra la pantalla, no la exactitud real; a esa escala el ruido ambiental puede superar el dígito mostrado, y ninguna ficha aporta el dato de repetibilidad que lo confirmaría."
 
 verdicts:
-  - profile: "joyería, polvos o gemas en muestras pequeñas (<50 g)"
+  - profile: "joyería, polvos o gemas en muestras de menos de 50 g"
     pick: "UNIWEIGH UNI-TR-50-001-BK"
-    why: "Mayor legibilidad del grupo (0,001 g) e incluye pesa de calibración de 50 g, según su ficha, aunque sin certificado de exactitud."
-  - profile: "laboratorio con muestras de hasta 5 kg que requieren resolución fina"
-    pick: "Bonvoisin 5000g/0,01g"
-    why: "Combina la mayor capacidad con la legibilidad más fina en ese rango (500.000 divisiones calculadas), aunque sin pesa de calibración incluida para esta versión."
-  - profile: "pesar cantidades grandes sin necesitar más que la décima de gramo"
+    why: "La única que trae pesa de calibración y cortavientos, que es lo que permite aprovechar su escalón de 0,001 g. Y la más barata de las cinco."
+  - profile: "pesar hasta 5 kg cuando la décima de gramo basta"
     pick: "CGOLDENWALL CNA403"
-    why: "Mayor capacidad del grupo junto con Bonvoisin 5000g, calibrada de fábrica según su ficha, con plato de acero inoxidable desmontable."
-  - profile: "necesita exactitud certificada y trazable para control de calidad regulado"
+    why: "Sus 50.000 escalones son una promesa modesta para una galga, calibrada de fábrica y con el término correcto en la ficha: legibilidad."
+  - profile: "necesitas la centésima de gramo por encima de 200 g"
+    pick: "Bonvoisin 5000g 0,01g, comprobándola tú"
+    why: "Es la única que lo ofrece, pero promete 500.000 escalones sin declarar repetibilidad. Compra una pesa de calibración y repite pesadas antes de fiarte del último dígito."
+  - profile: "necesitas exactitud certificada y trazable"
     pick: "no comprar ninguno de estos"
-    why: "Ninguna de las cinco fichas declara exactitud, repetibilidad ni linealidad, datos imprescindibles para una decisión de uso regulado."
+    why: "Ninguna de las cinco fichas declara exactitud, repetibilidad ni linealidad, que son los datos que lo garantizarían."
 ---
 
 Estas balanzas convierten la deformación de una celda de carga (galga extensométrica) en una señal eléctrica proporcional al peso que se apoya sobre el plato. Lo que el anuncio llama 'precisión de 0,001 g' o '0,01 g' es en realidad la **legibilidad**: el incremento mínimo que la pantalla puede mostrar, no una medida de cuánto se desvía esa lectura del peso verdadero.
 
 Por eso la elección real pasa por dos ejes que sí aparecen en todas las fichas: la **capacidad máxima** (cuánto puedes pesar sin dañar el sensor) y la **legibilidad** (cuán fino es el escalón mostrado), que suelen ir en compromiso entre sí. Un tercer eje, la exactitud o repetibilidad real del instrumento, simplemente no está en ninguna de las cinco fichas consultadas, así que esa parte de la decisión queda fuera de lo que el vendedor declara.
+
+Hay una forma de medir cuánto promete cada ficha: dividir la capacidad entre el escalón. Una balanza de 50 g que muestra 0,001 g distingue 50.000 escalones; una de 5000 g con 0,01 g, 500.000. Como referencia, la norma de metrología legal OIML R76 limita las balanzas de clase II, las de laboratorio corriente, a 100.000 escalones de verificación; por encima está la clase I, la de las balanzas analíticas, que no suelen usar galgas extensométricas sino compensación electromagnética. Una pantalla puede mostrar más escalones de los que el sensor es capaz de repetir: ese cociente mide lo que promete la pantalla, no lo que garantiza la balanza.
