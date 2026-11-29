@@ -1,7 +1,7 @@
 ---
 title: "El nonio: cómo leer 0,05 mm sin electrónica ni lupa"
 pubDate: 2026-11-27
-description: "Un calibre Mitutoyo sin pilas puede ser más preciso que uno digital si entiendes el truco geométrico de la escala vernier."
+description: "Un calibre sin pilas puede ser más fiable que uno digital si entiendes el truco geométrico de la escala vernier."
 category: "mecánica"
 image: "/images/blog/2026-11-27-el-nonio-como-leer-0-05-mm-sin-electronica-ni-lupa.jpg"
 tags: ["ciencia", "hobbies", "divulgación"]
@@ -21,7 +21,7 @@ El error más común al usar un vernier no es de lectura, es de presión: apriet
 3. Repite la medición tres veces, cerrando y abriendo el calibre entre cada una.
 4. Si las tres lecturas varían más de 0,05 mm, el problema no es tu vista: revisa el desgaste de las quijadas o la suciedad entre las escalas.
 
-El Mitutoyo 530-101 cumple la norma DIN 862 y cubre un rango de 0 a 150 mm con una resolución de 0,05 mm, suficiente para la mayoría de trabajos de taller y modelismo donde no necesitas las micras de un micrómetro. Su tornillo de bloqueo permite fijar la lectura antes de retirar la pieza, algo que agradecerás en mediciones internas donde no puedes ver la escala mientras mides. No tiene pantalla ni conversión automática a pulgadas, así que si tu trabajo exige cambiar de unidades constantemente, un modelo digital te ahorrará cálculos mentales.
+El Mitutoyo 530-101 cumple la norma DIN 862 y cubre un rango de 0 a 150 mm. Su ficha no indica la resolución del nonio, así que compruébala en el propio instrumento contando las divisiones de la escala móvil con la fórmula de arriba. Un vernier es suficiente para la mayoría de trabajos de taller y modelismo donde no necesitas las micras de un micrómetro. Su tornillo de bloqueo permite fijar la lectura antes de retirar la pieza, algo que agradecerás en mediciones internas donde no puedes ver la escala mientras mides. No tiene pantalla ni conversión automática a pulgadas, así que si tu trabajo exige cambiar de unidades constantemente, un modelo digital te ahorrará cálculos mentales.
 
 ---
 
