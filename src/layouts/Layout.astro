@@ -55,6 +55,19 @@ const ogImageURL = new URL(image, Astro.site);
 
 		{/* Umami autoalojado. Solo en producción, para no contaminar las métricas
 		    con `npm run dev`. `is:inline` evita que Astro procese el script. */}
+		{/* Excluir mis propias visitas sin depender de la IP: abrir cualquier página
+		    con `?umami=off` una vez en cada navegador que use (móvil incluido) y el
+		    tracker deja de enviar, porque comprueba `localStorage["umami.disabled"]`.
+		    `?umami=on` lo deshace. Va antes del tracker, que es `defer`. */}
+		{import.meta.env.PROD && (
+			<script is:inline>
+				try {
+					var umamiFlag = new URLSearchParams(location.search).get("umami");
+					if (umamiFlag === "off") localStorage.setItem("umami.disabled", "1");
+					else if (umamiFlag === "on") localStorage.removeItem("umami.disabled");
+				} catch (e) {}
+			</script>
+		)}
 		{import.meta.env.PROD && (
 			<script
 				is:inline
