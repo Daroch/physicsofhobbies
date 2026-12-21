@@ -74,3 +74,28 @@ jobs:
             🚀 ¡Nuevo post publicado en Physics of Hobbies!
             "${{ github.event.head_commit.message }}"
             Míralo aquí: https://physicsofhobbies.com/
+
+      # IndexNow (Bing, Yandex y los que tiran del índice de Bing): avisa de los
+      # artículos que añadió o cambió este push, ya desplegados. Google no
+      # participa. Va al final y con continue-on-error porque es un extra: si
+      # falla, el despliegue ya está hecho y no debe marcarse como fallido.
+      # Con workflow_dispatch no hay `before`, así que no envía nada.
+      - name: Checkout para IndexNow
+        if: github.event_name == 'push'
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      - name: Avisar por IndexNow
+        if: github.event_name == 'push'
+        continue-on-error: true
+        env:
+          ANTES: ${{ github.event.before }}
+          DESPUES: ${{ github.sha }}
+        run: |
+          if [ -z "$ANTES" ] || [ "$ANTES" = "0000000000000000000000000000000000000000" ]; then
+            echo "Sin commit previo con el que comparar; no se avisa."
+            exit 0
+          fi
+          git diff --name-only --diff-filter=AMR "$ANTES" "$DESPUES" -- src/content/blog \
+            | xargs -r python3 scripts/indexnow.py
