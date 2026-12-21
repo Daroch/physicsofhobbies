@@ -1,0 +1,22 @@
+# Informe mensual de Search Console → Telegram (@ThotReportsBot).
+# Instalación: scripts/servidor/instalar-informe-gsc.sh, desde el portátil.
+[Unit]
+Description=Informe mensual de Search Console de Physics of Hobbies
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+TimeoutStartSec=5min
+# Mismo bot y mismo chat que el aviso de reinicio: TELEGRAM_TOKEN y TELEGRAM_CHAT_ID.
+EnvironmentFile=/etc/aviso-reinicio.env
+# El JSON de la service account (solo lectura de GSC) llega por LoadCredential:
+# el usuario dinámico lo ve en %d sin que el fichero original deje de ser de root/600.
+LoadCredential=gsc.json:/etc/informe-gsc/gsc.json
+DynamicUser=yes
+StateDirectory=informe-gsc
+ExecStart=/opt/informe-gsc/venv/bin/python /opt/informe-gsc/scripts/informe_mensual.py --credentials %d/gsc.json --out %S/informe-gsc --telegram
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes

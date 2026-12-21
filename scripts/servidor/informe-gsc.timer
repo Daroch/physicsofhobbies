@@ -1,0 +1,10 @@
+[Unit]
+Description=Informe de Search Console el día 1 de cada mes
+
+[Timer]
+OnCalendar=*-*-01 09:30 Europe/Madrid
+# Si el servidor estaba apagado el día 1, se lanza al arrancar.
+Persistent=true
+
+[Install]
+WantedBy=timers.target
