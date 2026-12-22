@@ -25,4 +25,4 @@ El Mitutoyo 530-101 cumple la norma DIN 862 y cubre un rango de 0 a 150 mm. Su f
 
 ---
 
-**¿Comparando modelos?** En [Pie de rey: digital, analógico o vernier según precisión](/blog/2026-10-31-pie-de-rey-digital-analogico-o-vernier-segun-precision/) analizo varias fichas de este tipo de producto y qué dato de la ficha decide la compra.
+**¿Comparando modelos?** En [Pie de rey digital, analógico o vernier: cuál comprar](/blog/2026-10-31-pie-de-rey-digital-analogico-o-vernier-segun-precision/) analizo varias fichas de este tipo de producto y qué dato de la ficha decide la compra.

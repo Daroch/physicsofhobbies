@@ -25,4 +25,4 @@ Esta ATsafepro cubre un rango de 3 a 60 Nm con memoria de valores preestablecido
 
 ---
 
-**¿Comparando modelos?** En [Qué llave dinamométrica comprar según el par que aprietes](/blog/2026-08-10-que-llave-dinamometrica-necesitas-segun-el-par-que-aprietes/) analizo varias fichas de este tipo de producto y qué dato de la ficha decide la compra.
+**¿Comparando modelos?** En [Llave dinamométrica para bici, moto o coche: cuál comprar](/blog/2026-08-10-que-llave-dinamometrica-necesitas-segun-el-par-que-aprietes/) analizo varias fichas de este tipo de producto y qué dato de la ficha decide la compra.

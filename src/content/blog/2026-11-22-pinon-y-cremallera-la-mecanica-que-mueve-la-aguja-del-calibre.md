@@ -25,4 +25,4 @@ Este Spurtar de 0-150 mm trabaja con ese mismo principio de piñón y cremallera
 
 ---
 
-**¿Comparando modelos?** En [Pie de rey: digital, analógico o vernier según precisión](/blog/2026-10-31-pie-de-rey-digital-analogico-o-vernier-segun-precision/) analizo varias fichas de este tipo de producto y qué dato de la ficha decide la compra.
+**¿Comparando modelos?** En [Pie de rey digital, analógico o vernier: cuál comprar](/blog/2026-10-31-pie-de-rey-digital-analogico-o-vernier-segun-precision/) analizo varias fichas de este tipo de producto y qué dato de la ficha decide la compra.

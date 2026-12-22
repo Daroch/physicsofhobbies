@@ -1,7 +1,7 @@
 ---
-title: "Por qué 45 W no es una cifra del power bank sino un acuerdo con tu móvil"
+title: "Power bank de 45 W: por qué puede cargar solo a 15 W"
 pubDate: 2026-09-07
-description: "Los 45 W de la caja solo existen si tu móvil, el cable y la batería pactan un voltaje. Cuando no lo hacen, cargas a 15 W sin enterarte."
+description: "Los 45 W solo llegan si el aparato y el cable aceptan 15 V o más. Cómo comprobar en cinco minutos qué potencia se ha negociado de verdad."
 category: "electrónica"
 image: "/images/blog/2026-09-07-por-que-45-w-no-es-una-cifra-del-power-bank-sino-un-acuerdo-con-tu-movil.jpg"
 tags: ["ciencia", "hobbies", "divulgación"]

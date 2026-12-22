@@ -21,4 +21,4 @@ Este juego de KRETLAW cubre tres rangos con tres llaves distintas (20-220 Nm, 5-
 
 ---
 
-**¿Comparando modelos?** En [Qué llave dinamométrica comprar según el par que aprietes](/blog/2026-08-10-que-llave-dinamometrica-necesitas-segun-el-par-que-aprietes/) analizo varias fichas de este tipo de producto y qué dato de la ficha decide la compra.
+**¿Comparando modelos?** En [Llave dinamométrica para bici, moto o coche: cuál comprar](/blog/2026-08-10-que-llave-dinamometrica-necesitas-segun-el-par-que-aprietes/) analizo varias fichas de este tipo de producto y qué dato de la ficha decide la compra.

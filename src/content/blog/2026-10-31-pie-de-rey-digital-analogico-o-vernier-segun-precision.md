@@ -1,7 +1,7 @@
 ---
-title: "Pie de rey: digital, analógico o vernier según precisión"
+title: "Pie de rey digital, analógico o vernier: cuál comprar"
 pubDate: 2026-10-31
-description: "Solo 2 de 5 fichas declaran resolución (0,05 mm y 0,01 mm); el resto no la especifica, dato clave antes de comprar."
+description: "Qué resolución necesitas, cuándo te conviene uno sin pila y por qué 3 de las 5 fichas comparadas no declaran su precisión."
 category: "mecánica"
 tags: ["comparativa", "ciencia", "hobbies"]
 type: "roundup"

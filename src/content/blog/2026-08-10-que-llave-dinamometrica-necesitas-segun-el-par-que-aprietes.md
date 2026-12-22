@@ -1,7 +1,7 @@
 ---
-title: "Qué llave dinamométrica comprar según el par que aprietes"
+title: "Llave dinamométrica para bici, moto o coche: cuál comprar"
 pubDate: 2026-08-10
-description: "El error se mide en porcentaje de la lectura, así que la misma precisión declarada significa cosas distintas según el par. Tres cuadradillos comparados por ficha."
+description: "Una llave de 20-220 Nm no sirve para los 6 Nm de una bici. Qué cuadradillo y qué rango necesitas según lo que aprietes, con tres llaves comparadas por ficha."
 category: "mecánica"
 tags: ["mecánica", "par de apriete", "herramientas", "torque"]
 type: "roundup"
